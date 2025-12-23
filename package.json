@@ -1,0 +1,12 @@
+{
+  "name": "remote-control-panel",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@netlify/blobs": "^4.0.0"
+  },
+  "scripts": {
+    "build": "mkdir -p functions && echo 'Building...'",
+    "deploy": "netlify deploy --prod"
+  }
+}
